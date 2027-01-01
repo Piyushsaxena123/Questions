@@ -246,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Piyushsaxena123/Questions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Piyushsaxena123/Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Piyushsaxena123/Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0672-bulb-switcher-ii](https://github.com/Piyushsaxena123/Questions/tree/master/0672-bulb-switcher-ii) |
@@ -482,4 +483,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Piyushsaxena123/Questions/tree/master/0278-first-bad-version) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Piyushsaxena123/Questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
